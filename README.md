@@ -3,9 +3,9 @@
 
 ## Student Information
 
-Name: YOUR NAME
+Name: Adilkhan Batyrbek
 
-Group: YOUR GROUP
+Group: SE-2513
 
 ## 1. Objective
 
